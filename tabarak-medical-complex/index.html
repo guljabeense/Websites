@@ -16,15 +16,15 @@
    TYPE Sora display + Inter text
    LAYOUT laptop: title and actions across the top of a green band, scene full width beneath; phone: title, scene, actions stacked */
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0c1714);
---ink:light-dark(#0f201b,#e8f1ee);
---muted:light-dark(#4a5d57,#a7bab4);
---line:light-dark(#dde7e3,#22342f);
---soft:light-dark(#eef5f2,#13221e);
---pine:#0b5a47;--pine2:#0e6e57;--deep:#073b2f;
+--bg:light-dark(#ffffff,#0c1520);
+--ink:light-dark(#0f1f2b,#e8f0f6);
+--muted:light-dark(#4a5b68,#a9b8c4);
+--line:light-dark(#dbe8f1,#22323f);
+--soft:light-dark(#eaf5fc,#122130);
+--pine:#1f7fc4;--pine2:#1a6fae;--deep:#0f4c81;
 --glacier:light-dark(#cfe6ef,#1d3a44);
 --red:#d7322a;--gold:#f2c14e;
---onpine:#f3faf7}
+--onpine:#f4faff}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -51,14 +51,14 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--deep)
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font:600 15px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap}
 .btn-red{background:var(--red);color:#fff}
 .btn-red:hover{background:#b9261f}
-.btn-ghost{border-color:color-mix(in srgb,var(--onpine) 55%,transparent);color:var(--onpine)}
-.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-ghost{border-color:#0f4c81;color:#0f4c81}
+.btn-ghost:hover{background:rgba(15,76,129,.08)}
 .btn-pine{background:var(--pine);color:#fff}
 .btn-pine:hover{background:var(--deep)}
 .btn[aria-disabled=true]{opacity:.9;cursor:default}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 /* hero */
-.hero{background:var(--pine);color:var(--onpine);padding-bottom:0}
+.hero{background:#d6ecfb;color:#0d2236;padding-bottom:0}
 .hero-top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end}
 .hero h1{font-size:clamp(36px,5.4vw,64px);font-weight:600}
 .hero p{font-size:clamp(17px,1.6vw,19px);max-width:34em;margin:18px 0 0;opacity:.92}
@@ -86,8 +86,8 @@ h2{font-size:clamp(30px,3.6vw,44px);font-weight:600}
 .ava{width:64px;height:64px;border-radius:50%;flex:none;display:grid;place-items:center;font:600 22px Sora,sans-serif;color:#fff}
 .doc h3{font-size:20px}
 .spec{color:var(--pine2);font-weight:600;font-size:15px}
-:root[data-theme=dark] .spec{color:#5fcfa8}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .spec{color:#5fcfa8}}
+:root[data-theme=dark] .spec{color:#7fd0f5}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .spec{color:#7fd0f5}}
 .doc dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px}
 .doc dt{color:var(--muted)}
 .doc dd{margin:0}
@@ -119,7 +119,7 @@ h2{font-size:clamp(30px,3.6vw,44px);font-weight:600}
 .mapcard p{margin:4px 0 14px;color:var(--muted);font-size:14px}
 .photo{margin:44px 0 0;position:relative;aspect-ratio:21/8;border-radius:16px;overflow:hidden;background:var(--soft);border:2px dashed var(--line);display:grid;place-items:center;text-align:center;color:var(--muted);font-size:15px;padding:16px}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.photo.has{border:0;padding:0;aspect-ratio:auto;height:min(520px,110vw);background:var(--deep)}
+.photo.has{border:0;padding:0;aspect-ratio:auto;height:min(520px,110vw);background:#d6ecfb}
 .photo.has img{object-fit:contain}
 @media(max-width:600px){.photo{aspect-ratio:4/3}}
 /* footer */
@@ -182,37 +182,37 @@ footer h3{font-size:15px}
     <div class="scene" aria-hidden="true">
       <svg viewBox="0 0 1600 380" preserveAspectRatio="xMidYMax slice">
         <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b5a47"/><stop offset="1" stop-color="#3f8f7a"/></linearGradient>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6ecfb"/><stop offset="1" stop-color="#a9d4f3"/></linearGradient>
           <linearGradient id="peak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4f7"/><stop offset="1" stop-color="#9fc8d4"/></linearGradient>
           <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#f2c14e"/></linearGradient>
         </defs>
         <rect width="1600" height="380" fill="url(#sky)"/>
         <!-- 24h arc: moon and sun -->
-        <path d="M180 300 A620 260 0 0 1 1420 300" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 10"/>
-        <circle cx="330" cy="120" r="26" fill="#f6f1df"/><circle cx="342" cy="112" r="24" fill="#2c7a65"/>
+        <path d="M180 300 A620 260 0 0 1 1420 300" fill="none" stroke="#0f4c81" stroke-opacity=".25" stroke-width="2" stroke-dasharray="4 10"/>
+        <circle cx="330" cy="120" r="26" fill="#f6f1df"/><circle cx="342" cy="112" r="24" fill="#cfe8fa"/>
         <circle cx="1290" cy="112" r="30" fill="#f2c14e"/><circle cx="1290" cy="112" r="44" fill="#f2c14e" opacity=".18"/>
         <!-- far range -->
-        <path d="M0 300 L120 210 L210 250 L330 150 L430 230 L520 190 L640 110 L760 220 L860 170 L980 80 L1100 200 L1200 150 L1320 210 L1440 140 L1600 230 L1600 380 L0 380Z" fill="#8bb8b8" opacity=".55"/>
+        <path d="M0 300 L120 210 L210 250 L330 150 L430 230 L520 190 L640 110 L760 220 L860 170 L980 80 L1100 200 L1200 150 L1320 210 L1440 140 L1600 230 L1600 380 L0 380Z" fill="#7fb3db" opacity=".6"/>
         <!-- main peak (Rakaposhi-like massif) -->
         <path d="M380 380 L640 140 L720 200 L840 70 L960 190 L1040 150 L1260 380Z" fill="url(#peak)"/>
         <path d="M840 70 L960 190 L1040 150 L1260 380 L900 380 L880 210Z" fill="#7fb0c0" opacity=".55"/>
         <path d="M640 140 L720 200 L700 240 L660 205 L610 250 L590 190Z" fill="#ffffff" opacity=".7"/>
         <path d="M840 70 L900 130 L870 150 L845 120 L815 160 L800 110Z" fill="#ffffff"/>
         <!-- near hills -->
-        <path d="M0 320 C200 270 360 300 520 285 C700 268 860 300 1040 290 C1240 280 1420 300 1600 280 L1600 380 L0 380Z" fill="#14634f"/>
-        <path d="M0 350 C260 320 520 345 800 335 C1080 325 1340 345 1600 330 L1600 380 L0 380Z" fill="#073b2f"/>
+        <path d="M0 320 C200 270 360 300 520 285 C700 268 860 300 1040 290 C1240 280 1420 300 1600 280 L1600 380 L0 380Z" fill="#3a8fd0"/>
+        <path d="M0 350 C260 320 520 345 800 335 C1080 325 1340 345 1600 330 L1600 380 L0 380Z" fill="#0f4c81"/>
         <!-- poplar rows -->
-        <g fill="#0a4a3b">
+        <g fill="#1d5f99">
           <ellipse cx="300" cy="318" rx="9" ry="34"/><ellipse cx="322" cy="322" rx="8" ry="30"/><ellipse cx="342" cy="316" rx="9" ry="36"/>
           <ellipse cx="1180" cy="314" rx="9" ry="36"/><ellipse cx="1202" cy="320" rx="8" ry="30"/><ellipse cx="1224" cy="312" rx="10" ry="38"/><ellipse cx="1246" cy="320" rx="8" ry="30"/>
         </g>
         <!-- hospital -->
         <g transform="translate(700 210)">
-          <rect x="-8" y="132" width="216" height="8" fill="#052b22" opacity=".5"/>
-          <rect x="0" y="40" width="200" height="96" fill="#f7fbfa"/>
-          <rect x="140" y="40" width="60" height="96" fill="#d9e8e4"/>
+          <rect x="-8" y="132" width="216" height="8" fill="#0b3a63" opacity=".5"/>
+          <rect x="0" y="40" width="200" height="96" fill="#f6fbff"/>
+          <rect x="140" y="40" width="60" height="96" fill="#d8e9f4"/>
           <rect x="60" y="0" width="80" height="136" fill="#ffffff"/>
-          <rect x="60" y="0" width="80" height="6" fill="#d9e8e4"/>
+          <rect x="60" y="0" width="80" height="6" fill="#d8e9f4"/>
           <g fill="url(#win)">
             <rect x="14" y="56" width="16" height="18"/><rect x="38" y="56" width="16" height="18"/>
             <rect x="14" y="86" width="16" height="18"/><rect x="38" y="86" width="16" height="18"/>
@@ -221,7 +221,7 @@ footer h3{font-size:15px}
             <rect x="74" y="62" width="14" height="16"/><rect x="112" y="62" width="14" height="16"/>
             <rect x="74" y="88" width="14" height="16"/><rect x="112" y="88" width="14" height="16"/>
           </g>
-          <rect x="86" y="108" width="28" height="28" fill="#0b5a47"/>
+          <rect x="86" y="108" width="28" height="28" fill="#1f7fc4"/>
           <circle cx="100" cy="30" r="24" fill="#d7322a" opacity=".25" class="glow"/>
           <path d="M94 14h12v10h10v12h-10v10H94V36H84V24h10z" fill="#d7322a"/>
         </g>
@@ -262,7 +262,7 @@ footer h3{font-size:15px}
     </div>
     <div class="docs">
       <article class="doc">
-        <div class="doc-top"><span class="ava" style="background:#0e6e57">MI</span><div><h3>Dr. Muhammad Ikhlaq</h3><div class="spec">Pulmonologist (chest specialist)</div></div></div>
+        <div class="doc-top"><span class="ava" style="background:#1584c7">MI</span><div><h3>Dr. Muhammad Ikhlaq</h3><div class="spec">Pulmonologist (chest specialist)</div></div></div>
         <p>Asthma, chronic cough, breathing difficulty, TB follow-up and other chest and lung problems.</p>
         <dl><dt>Qualifications</dt><dd>MBBS, MCPS (Pulmonology)</dd><dt>Experience</dt><dd>7 years</dd><dt>OPD</dt><dd>5:00 to 7:00 PM</dd></dl>
       </article>
