@@ -36,6 +36,8 @@ a{color:inherit}
 .band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .draft{background:#fff4d6;color:#4d3800;font-size:13.5px;text-align:center;padding:8px max(5vw,16px)}
 .draft b{font-weight:600}
+.banner{background:#fff}
+.banner img{display:block;width:100%;height:auto;max-width:1600px;margin:0 auto}
 .tag{display:inline-block;font:500 12px/1 Inter,sans-serif;background:#fff4d6;color:#6b4e00;border:1px solid #f0d58a;border-radius:99px;padding:4px 8px;vertical-align:middle;white-space:nowrap}
 /* nav */
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(8px);color:var(--onpine);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
@@ -151,7 +153,7 @@ footer h3{font-size:15px}
 </head>
 <body>
 
-<div class="draft" id="draftNote"><b>Draft preview.</b> The clinic's phone number, logo and photos are still to be added, and items marked "To confirm" need checking with the clinic.</div>
+<div class="draft" id="draftNote"><b>Draft preview.</b> Items marked "To confirm" still need checking with the clinic.</div>
 
 <header>
   <nav class="nav wrap" aria-label="Main">
@@ -165,6 +167,8 @@ footer h3{font-size:15px}
     <a class="btn btn-red callBtn" href="#visit">Call reception</a>
   </nav>
 </header>
+
+<div class="banner"><img src="images/banner.jpg" alt="Tabarak Medical Complex: Your health, our priority. Call 05811 551592" width="2000" height="761"></div>
 
 <main id="top">
 <section class="band hero">
@@ -346,7 +350,7 @@ footer h3{font-size:15px}
      Put the clinic's reception number between the quotes, e.g. "0581-1234567".
      When it is filled in, every "Call reception" button becomes a real call link.
      Set SHOW_DRAFT_NOTE to false once all details are confirmed. */
-  const CLINIC_PHONE = "";
+  const CLINIC_PHONE = "05811 551592";
   const SHOW_DRAFT_NOTE = true;
 
   const yr = document.getElementById('yr');
