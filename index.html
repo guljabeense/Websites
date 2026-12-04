@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tabarak Medical Complex</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Tabarak Medical Complex, Street No. 1, Jutial, Gilgit. Open 24 hours with emergency care and specialist consultations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, calm and trustworthy: a local hospital's front door
+   IDEA the clinic at the foot of the Karakoram, lit day and night
+   PICTURE wide illustrated scene: snow peaks over Jutial, the hospital with a lit cross, moon and sun on a 24h arc
+   COLOUR snow white ground, deep pine green field, glacier blue support, emergency red accent
+   TYPE Sora display + Inter text
+   LAYOUT laptop: title and actions across the top of a green band, scene full width beneath; phone: title, scene, actions stacked */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0c1714);
+--ink:light-dark(#0f201b,#e8f1ee);
+--muted:light-dark(#4a5d57,#a7bab4);
+--line:light-dark(#dde7e3,#22342f);
+--soft:light-dark(#eef5f2,#13221e);
+--pine:#0b5a47;--pine2:#0e6e57;--deep:#073b2f;
+--glacier:light-dark(#cfe6ef,#1d3a44);
+--red:#d7322a;--gold:#f2c14e;
+--onpine:#f3faf7}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.draft{background:#fff4d6;color:#4d3800;font-size:13.5px;text-align:center;padding:8px max(5vw,16px)}
+.draft b{font-weight:600}
+.tag{display:inline-block;font:500 12px/1 Inter,sans-serif;background:#fff4d6;color:#6b4e00;border:1px solid #f0d58a;border-radius:99px;padding:4px 8px;vertical-align:middle;white-space:nowrap}
+/* nav */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(8px);color:var(--onpine);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.nav{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 17px/1.1 Sora,sans-serif;white-space:nowrap}
+.brand small{display:block;font:400 12px Inter,sans-serif;opacity:.75}
+.mark{width:36px;height:36px;border-radius:9px;background:var(--onpine);display:grid;place-items:center;flex:none}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px}
+.links a{text-decoration:none;opacity:.85}
+.links a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.nav .btn{margin-left:8px}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font:600 15px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:#b9261f}
+.btn-ghost{border-color:color-mix(in srgb,var(--onpine) 55%,transparent);color:var(--onpine)}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-pine{background:var(--pine);color:#fff}
+.btn-pine:hover{background:var(--deep)}
+.btn[aria-disabled=true]{opacity:.9;cursor:default}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+/* hero */
+.hero{background:var(--pine);color:var(--onpine);padding-bottom:0}
+.hero-top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end}
+.hero h1{font-size:clamp(36px,5.4vw,64px);font-weight:600}
+.hero p{font-size:clamp(17px,1.6vw,19px);max-width:34em;margin:18px 0 0;opacity:.92}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+.scene{position:relative;height:clamp(220px,30vw,380px);margin-top:clamp(28px,4vw,48px);margin-left:calc(-1*max(5vw,16px));margin-right:calc(-1*max(5vw,16px))}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+/* status strip */
+.strip{background:var(--deep);color:var(--onpine);padding-block:22px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.fact b{display:block;font:600 20px/1.2 Sora,sans-serif}
+.fact span{font-size:14px;opacity:.78}
+/* sections */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:start}
+h2{font-size:clamp(30px,3.6vw,44px);font-weight:600}
+.lead{font-size:18px;color:var(--muted);margin:0}
+.about-pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:44px;padding-top:32px;border-top:1px solid var(--line)}
+.about-pts h3{font-size:19px;margin:12px 0 6px}
+.about-pts p{margin:0;color:var(--muted)}
+.ico{width:44px;height:44px;border-radius:11px;background:var(--soft);display:grid;place-items:center;color:var(--pine2)}
+/* doctors */
+.alt{background:var(--soft)}
+.docs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.doc{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.doc-top{display:flex;gap:16px;align-items:center}
+.ava{width:64px;height:64px;border-radius:50%;flex:none;display:grid;place-items:center;font:600 22px Sora,sans-serif;color:#fff}
+.doc h3{font-size:20px}
+.spec{color:var(--pine2);font-weight:600;font-size:15px}
+:root[data-theme=dark] .spec{color:#5fcfa8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .spec{color:#5fcfa8}}
+.doc dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px}
+.doc dt{color:var(--muted)}
+.doc dd{margin:0}
+.doc p{margin:0;color:var(--muted);font-size:15px}
+.doc.more{border-style:dashed;background:transparent;justify-content:center}
+/* services */
+.svcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:40px;border-top:1px solid var(--line)}
+.svc{padding:26px 24px 26px 0;border-bottom:1px solid var(--line);display:flex;gap:16px}
+.svc h3{font-size:18px;margin-bottom:4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.svc p{margin:0;color:var(--muted);font-size:15px}
+.svc.em .ico{background:var(--red);color:#fff}
+/* emergency band */
+.er{background:var(--red);color:#fff}
+.er .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.er h2{font-size:clamp(26px,3vw,38px)}
+.er p{margin:8px 0 0;opacity:.92;max-width:40em}
+.er .btn{background:#fff;color:var(--red)}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,4vw,56px);margin-top:40px;align-items:stretch}
+.info{display:flex;flex-direction:column;gap:22px}
+.row{display:flex;gap:14px}
+.row h3{font-size:16px;margin-bottom:2px}
+.row p{margin:0;color:var(--muted)}
+.map{position:relative;min-height:380px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--glacier)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mapcard{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px}
+.mapcard svg{position:absolute;inset:0;width:100%;height:100%}
+.mapcard div{position:relative;background:var(--bg);border-radius:14px;padding:18px 22px;box-shadow:0 6px 20px rgba(0,0,0,.12)}
+.mapcard p{margin:4px 0 14px;color:var(--muted);font-size:14px}
+.photo{margin:44px 0 0;position:relative;aspect-ratio:21/8;border-radius:16px;overflow:hidden;background:var(--soft);border:2px dashed var(--line);display:grid;place-items:center;text-align:center;color:var(--muted);font-size:15px;padding:16px}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo.has{border:0;padding:0}
+@media(max-width:600px){.photo{aspect-ratio:4/3}}
+/* footer */
+footer{background:var(--deep);color:var(--onpine)}
+.foot{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+footer p,footer li{opacity:.8;font-size:15px;margin:0}
+footer ul{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px}
+footer h3{font-size:15px}
+.legal{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:13.5px;opacity:.7}
+@media(max-width:900px){
+.links{display:none}
+.hero-top,.head,.contact{grid-template-columns:minmax(0,1fr)}
+.actions{justify-content:flex-start}
+.facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.docs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.foot{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.foot>div:first-child{grid-column:1/-1}}
+@media(max-width:600px){
+.nav .btn{display:none}
+.about-pts,.docs,.svcs{grid-template-columns:minmax(0,1fr)}
+.svc{padding-right:0}
+.map{min-height:300px}
+.btn{flex:1 1 auto;justify-content:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.glow{animation:none!important}}
+.glow{animation:glow 2.6s ease-in-out infinite}
+@keyframes glow{50%{opacity:.35}}
+</style>
+</head>
+<body>
+
+<div class="draft" id="draftNote"><b>Draft preview.</b> The clinic's phone number, logo and photos are still to be added, and items marked "To confirm" need checking with the clinic.</div>
+
+<header>
+  <nav class="nav wrap" aria-label="Main">
+    <a class="brand" href="#top">
+      <span class="mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M7 1h6v6h6v6h-6v6H7v-6H1V7h6z" fill="#d7322a"/></svg></span>
+      <span>Tabarak Medical Complex<small>Jutial, Gilgit</small></span>
+    </a>
+    <div class="links">
+      <a href="#about">About</a><a href="#doctors">Doctors</a><a href="#services">Services</a><a href="#visit">Visit us</a>
+    </div>
+    <a class="btn btn-red callBtn" href="#visit">Call reception</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <div>
+        <h1>Caring for Gilgit, 24 hours a day</h1>
+        <p>Tabarak Medical Complex is a hospital on Street No. 1, Jutial, near Public School Chowk. Our doors are open day and night for emergencies and specialist care.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-red callBtn" href="#visit">Call reception</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=35.9045076,74.3632344" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <svg viewBox="0 0 1600 380" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b5a47"/><stop offset="1" stop-color="#3f8f7a"/></linearGradient>
+          <linearGradient id="peak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4f7"/><stop offset="1" stop-color="#9fc8d4"/></linearGradient>
+          <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#f2c14e"/></linearGradient>
+        </defs>
+        <rect width="1600" height="380" fill="url(#sky)"/>
+        <!-- 24h arc: moon and sun -->
+        <path d="M180 300 A620 260 0 0 1 1420 300" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 10"/>
+        <circle cx="330" cy="120" r="26" fill="#f6f1df"/><circle cx="342" cy="112" r="24" fill="#2c7a65"/>
+        <circle cx="1290" cy="112" r="30" fill="#f2c14e"/><circle cx="1290" cy="112" r="44" fill="#f2c14e" opacity=".18"/>
+        <!-- far range -->
+        <path d="M0 300 L120 210 L210 250 L330 150 L430 230 L520 190 L640 110 L760 220 L860 170 L980 80 L1100 200 L1200 150 L1320 210 L1440 140 L1600 230 L1600 380 L0 380Z" fill="#8bb8b8" opacity=".55"/>
+        <!-- main peak (Rakaposhi-like massif) -->
+        <path d="M380 380 L640 140 L720 200 L840 70 L960 190 L1040 150 L1260 380Z" fill="url(#peak)"/>
+        <path d="M840 70 L960 190 L1040 150 L1260 380 L900 380 L880 210Z" fill="#7fb0c0" opacity=".55"/>
+        <path d="M640 140 L720 200 L700 240 L660 205 L610 250 L590 190Z" fill="#ffffff" opacity=".7"/>
+        <path d="M840 70 L900 130 L870 150 L845 120 L815 160 L800 110Z" fill="#ffffff"/>
+        <!-- near hills -->
+        <path d="M0 320 C200 270 360 300 520 285 C700 268 860 300 1040 290 C1240 280 1420 300 1600 280 L1600 380 L0 380Z" fill="#14634f"/>
+        <path d="M0 350 C260 320 520 345 800 335 C1080 325 1340 345 1600 330 L1600 380 L0 380Z" fill="#073b2f"/>
+        <!-- poplar rows -->
+        <g fill="#0a4a3b">
+          <ellipse cx="300" cy="318" rx="9" ry="34"/><ellipse cx="322" cy="322" rx="8" ry="30"/><ellipse cx="342" cy="316" rx="9" ry="36"/>
+          <ellipse cx="1180" cy="314" rx="9" ry="36"/><ellipse cx="1202" cy="320" rx="8" ry="30"/><ellipse cx="1224" cy="312" rx="10" ry="38"/><ellipse cx="1246" cy="320" rx="8" ry="30"/>
+        </g>
+        <!-- hospital -->
+        <g transform="translate(700 210)">
+          <rect x="-8" y="132" width="216" height="8" fill="#052b22" opacity=".5"/>
+          <rect x="0" y="40" width="200" height="96" fill="#f7fbfa"/>
+          <rect x="140" y="40" width="60" height="96" fill="#d9e8e4"/>
+          <rect x="60" y="0" width="80" height="136" fill="#ffffff"/>
+          <rect x="60" y="0" width="80" height="6" fill="#d9e8e4"/>
+          <g fill="url(#win)">
+            <rect x="14" y="56" width="16" height="18"/><rect x="38" y="56" width="16" height="18"/>
+            <rect x="14" y="86" width="16" height="18"/><rect x="38" y="86" width="16" height="18"/>
+            <rect x="152" y="56" width="16" height="18"/><rect x="176" y="56" width="16" height="18"/>
+            <rect x="152" y="86" width="16" height="18"/><rect x="176" y="86" width="16" height="18"/>
+            <rect x="74" y="62" width="14" height="16"/><rect x="112" y="62" width="14" height="16"/>
+            <rect x="74" y="88" width="14" height="16"/><rect x="112" y="88" width="14" height="16"/>
+          </g>
+          <rect x="86" y="108" width="28" height="28" fill="#0b5a47"/>
+          <circle cx="100" cy="30" r="24" fill="#d7322a" opacity=".25" class="glow"/>
+          <path d="M94 14h12v10h10v12h-10v10H94V36H84V24h10z" fill="#d7322a"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="strip" style="padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))">
+  <div class="wrap facts">
+    <div class="fact"><b>Open 24 hours</b><span>Every day, including holidays</span></div>
+    <div class="fact"><b>24/7 emergency</b><span>Walk in any time</span></div>
+    <div class="fact"><b>4.5 ★ on Google</b><span>Rated by patients on Google Maps</span></div>
+    <div class="fact"><b>Jutial, Gilgit</b><span>Street No. 1, near Public School Chowk</span></div>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap">
+    <div class="head">
+      <h2>Trusted care, close to home</h2>
+      <p class="lead">Tabarak Medical Complex serves families across Jutial, Gilgit city and the wider Gilgit-Baltistan region. Our doctors, nurses and staff provide emergency care and specialist consultations around the clock, with treatment that is professional, ethical and close to home.</p>
+    </div>
+    <figure class="photo" id="photo"><span>Photo of the Tabarak Medical Complex building goes here.<br>Save it as <b>images/building.jpg</b> next to this page.</span><img src="images/building.jpg" alt="Tabarak Medical Complex building, Jutial, Gilgit" hidden onload="this.hidden=false;this.parentNode.classList.add('has');this.previousElementSibling.hidden=true"></figure>
+    <div class="about-pts">
+      <div><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Always open</h3><p>Day or night, there is someone at reception and a doctor on call for emergencies.</p></div>
+      <div><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3v6a6 6 0 0 0 12 0V3"/><circle cx="18" cy="17" r="3"/><path d="M12 15v1a5 5 0 0 0 5 5"/></svg></span><h3>Qualified specialists</h3><p>Visiting consultants hold regular OPD clinics so you can see a specialist without leaving Gilgit.</p></div>
+      <div><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><h3>Easy to reach</h3><p>On Street No. 1 in Jutial, a short walk from Public School Chowk.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="doctors">
+  <div class="wrap">
+    <div class="head">
+      <h2>Our specialists</h2>
+      <p class="lead">Consultants who hold OPD clinics at Tabarak Medical Complex. Please call reception to confirm timings before you visit, as schedules can change.</p>
+    </div>
+    <div class="docs">
+      <article class="doc">
+        <div class="doc-top"><span class="ava" style="background:#0e6e57">MI</span><div><h3>Dr. Muhammad Ikhlaq</h3><div class="spec">Pulmonologist (chest specialist)</div></div></div>
+        <p>Asthma, chronic cough, breathing difficulty, TB follow-up and other chest and lung problems.</p>
+        <dl><dt>Qualifications</dt><dd>MBBS, MCPS (Pulmonology)</dd><dt>Experience</dt><dd>7 years</dd><dt>OPD</dt><dd>5:00 to 7:00 PM</dd></dl>
+      </article>
+      <article class="doc">
+        <div class="doc-top"><span class="ava" style="background:#2f6f93">SA</span><div><h3>Dr. Sohail Ahmad</h3><div class="spec">Psychiatrist</div></div></div>
+        <p>Anxiety, depression, sleep problems, stress and other mental health concerns, in confidence.</p>
+        <dl><dt>Qualifications</dt><dd>MBBS, PMDC registered</dd><dt>Experience</dt><dd>5 years</dd><dt>OPD</dt><dd>Call reception for timings</dd></dl>
+      </article>
+      <article class="doc more">
+        <h3>More doctors <span class="tag">To confirm</span></h3>
+        <p>Further consultants and their OPD timings will be listed here. Ask at reception for the current doctor schedule.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2>Services</h2>
+      <p class="lead">From urgent care at 3 AM to a planned specialist visit, our services are under one roof.</p>
+    </div>
+    <div class="svcs">
+      <div class="svc em"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg></span><div><h3>24/7 Emergency</h3><p>Open around the clock for accidents, sudden illness and urgent care.</p></div></div>
+      <div class="svc"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><div><h3>Specialist OPD</h3><p>Chest and psychiatry clinics, with consultants on scheduled days.</p></div></div>
+      <div class="svc"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg></span><div><h3>Laboratory <span class="tag">To confirm</span></h3><p>Blood tests and routine investigations.</p></div></div>
+      <div class="svc"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 22h10M12 18v4M7 11h2l2-3 2 6 2-3h2"/></svg></span><div><h3>X-ray, ultrasound and ECG <span class="tag">To confirm</span></h3><p>Imaging and heart tracing on site.</p></div></div>
+      <div class="svc"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="8" rx="4"/><path d="M12 8v8"/></svg></span><div><h3>Pharmacy <span class="tag">To confirm</span></h3><p>In-house pharmacy for prescribed medicines.</p></div></div>
+      <div class="svc"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="2"/></svg></span><div><h3>Inpatient rooms <span class="tag">To confirm</span></h3><p>Admission and nursing care for patients who need to stay.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band er">
+  <div class="wrap">
+    <div><h2>In an emergency, come straight in</h2><p>Our emergency department is open 24 hours a day, 7 days a week, on Street No. 1, Jutial. For an ambulance anywhere in Pakistan you can also dial Rescue 1122.</p></div>
+    <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=35.9045076,74.3632344" target="_blank" rel="noopener">Directions to the hospital</a>
+  </div>
+</section>
+
+<section class="band" id="visit">
+  <div class="wrap">
+    <h2>Visit us</h2>
+    <div class="contact">
+      <div class="info">
+        <div class="row"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.3-7-12a7 7 0 0 1 14 0c0 5.7-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><div><h3>Address</h3><p>Street No. 1, Jutial, Gilgit 15100<br>Near Public School Chowk<br>Plus code W937+R7</p></div></div>
+        <div class="row"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>Hours</h3><p>Open 24 hours, every day<br>Specialist OPD timings vary by doctor</p></div></div>
+        <div class="row"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><div><h3>Phone</h3><p id="phoneText"><span class="tag">To add</span> Reception number coming soon</p></div></div>
+        <div class="row"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg></span><div><h3>Facebook</h3><p><a href="https://www.facebook.com/tabarakmedicalcomplex/" target="_blank" rel="noopener">facebook.com/tabarakmedicalcomplex</a></p></div></div>
+        <div><a class="btn btn-pine" href="https://www.google.com/maps/dir/?api=1&destination=35.9045076,74.3632344" target="_blank" rel="noopener">Get directions in Google Maps</a></div>
+      </div>
+      <div class="map">
+        <div class="mapcard">
+          <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="400" fill="var(--glacier)"/><g stroke="var(--bg)" stroke-width="14" fill="none" stroke-linecap="round"><path d="M-20 260 C150 240 300 280 620 220"/><path d="M220 -20 L300 420"/><path d="M420 -20 C400 120 460 260 430 420"/></g><g stroke="var(--bg)" stroke-width="5" fill="none" opacity=".8"><path d="M-20 120 L620 150"/><path d="M80 -20 L120 420"/><path d="M-20 340 L620 320"/></g></svg>
+          <div><strong>Tabarak Medical Complex</strong><p>Street No. 1, Jutial, Gilgit</p><a class="btn btn-pine" href="https://www.google.com/maps/place/Tabarak+Medical+Complex+Jutial+Gilgit/@35.9045076,74.3632344,17z" target="_blank" rel="noopener">Open map</a></div>
+        </div>
+        <iframe title="Map showing Tabarak Medical Complex, Jutial, Gilgit" src="https://www.google.com/maps?q=35.9045076,74.3632344&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top"><span class="mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M7 1h6v6h6v6h-6v6H7v-6H1V7h6z" fill="#d7322a"/></svg></span><span>Tabarak Medical Complex<small>Jutial, Gilgit</small></span></a>
+        <p style="margin-top:14px;max-width:30em">A 24-hour hospital serving Gilgit-Baltistan with emergency care and specialist consultations.</p>
+      </div>
+      <div><h3>Visit</h3><ul><li>Street No. 1, Jutial, Gilgit 15100</li><li>Near Public School Chowk</li><li>Open 24 hours</li></ul></div>
+      <div><h3>Explore</h3><ul><li><a href="#about">About</a></li><li><a href="#doctors">Doctors</a></li><li><a href="#services">Services</a></li><li><a href="#visit">Contact and map</a></li></ul></div>
+    </div>
+    <div class="legal">© <span id="yr">2026</span> Tabarak Medical Complex. This website gives general information only and is not medical advice. In an emergency, come to the hospital or call Rescue 1122.</div>
+  </div>
+</footer>
+
+<script>
+{
+  /* ===== EDIT HERE =====
+     Put the clinic's reception number between the quotes, e.g. "0581-1234567".
+     When it is filled in, every "Call reception" button becomes a real call link.
+     Set SHOW_DRAFT_NOTE to false once all details are confirmed. */
+  const CLINIC_PHONE = "";
+  const SHOW_DRAFT_NOTE = true;
+
+  const yr = document.getElementById('yr');
+  yr.textContent = new Date().getFullYear();
+  if (!SHOW_DRAFT_NOTE) document.getElementById('draftNote').hidden = true;
+  if (CLINIC_PHONE) {
+    const tel = 'tel:' + CLINIC_PHONE.replace(/[^\d+]/g, '');
+    document.querySelectorAll('.callBtn').forEach(b => { b.href = tel; b.textContent = 'Call ' + CLINIC_PHONE; });
+    const p = document.getElementById('phoneText');
+    p.textContent = '';
+    const a = document.createElement('a');
+    a.href = tel; a.textContent = CLINIC_PHONE + ' (24 hours)';
+    p.appendChild(a);
+  }
+}
+</script>
+</body>
+</html>
