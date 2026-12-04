@@ -119,7 +119,8 @@ h2{font-size:clamp(30px,3.6vw,44px);font-weight:600}
 .mapcard p{margin:4px 0 14px;color:var(--muted);font-size:14px}
 .photo{margin:44px 0 0;position:relative;aspect-ratio:21/8;border-radius:16px;overflow:hidden;background:var(--soft);border:2px dashed var(--line);display:grid;place-items:center;text-align:center;color:var(--muted);font-size:15px;padding:16px}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.photo.has{border:0;padding:0}
+.photo.has{border:0;padding:0;aspect-ratio:auto;height:min(520px,110vw);background:var(--deep)}
+.photo.has img{object-fit:contain}
 @media(max-width:600px){.photo{aspect-ratio:4/3}}
 /* footer */
 footer{background:var(--deep);color:var(--onpine)}
